@@ -1,0 +1,79 @@
+{
+  "HomePage": "Home",
+  "AddressList": "Address List",
+  "AddNewAddress": "Add New Address",
+  "Welcome": "Welcome to Home Page",
+  "EditAddress": "Edit Address",
+  "Coupons": "Coupons",
+
+  "AddressCard": {
+    "Default": "Default",
+    "Edit": "Edit",
+    "Delete": "Delete"
+  },
+  
+  "AddressForm": {
+    "AddTitle": "Add New Address",
+    "EditTitle": "Edit Address",
+    "Recipient": "Recipient",
+    "RecipientPlaceholder": "Please enter recipient's name",
+    "Phone": "Phone Number",
+    "PhonePlaceholder": "Please enter recipient's phone",
+    "MapPicker": "Map Picker (Drag the map)",
+    "DetailAddress": "Detail Address",
+    "DetailAddressPlaceholder": "Street, building, apartment, etc.",
+    "Room": "Room / Apt. #",
+    "RoomPlaceholder": "e.g., Apt 101",
+    "Tag": "Address Tag",
+    "TagHome": "Home",
+    "TagCompany": "Company",
+    "TagSchool": "School",
+    "SetDefault": "Set as default address",
+    "Save": "Save"
+  },
+  
+  "DeleteConfirm": "Are you sure you want to delete this address?",
+
+  "CouponPage": {
+    "RedPacketBalance": "Red Packet Balance (HKD)",
+    "TabUnused": "Unused",
+    "TabUsed": "Used",
+    "TabExpired": "Expired",
+    "GoToCenter": "Go to Coupon Center >",
+    "DemoCoupon1_Condition": "Valid on orders over ¥30",
+    "DemoCoupon1_Scope": "Platform-wide",
+    "DemoCoupon1_Expiry": "Expires 2025-12-31",
+    "DemoCoupon2_Condition": "Valid on orders over ¥50",
+    "DemoCoupon2_Scope": "Valid for specific merchants",
+    "DemoCoupon2_Expiry": "Used on 2025-11-10",
+    "DemoCoupon3_Condition": "Valid on orders over ¥100",
+    "DemoCoupon3_Scope": "New User Only",
+    "DemoCoupon3_Expiry": "Expired on 2025-11-01",
+    "DemoCoupon4_Condition": "Valid on orders over ¥80",
+    "DemoCoupon4_Scope": "Delivery Fee Only",
+    "DemoCoupon4_Expiry": "Valid for 7 days after claiming",
+    "DemoCoupon5_Condition": "Valid on orders over ¥100",
+    "DemoCoupon5_Scope": "Platform-wide",
+    "DemoCoupon5_Expiry": "Valid for 30 days after claiming"
+  },
+
+  "CouponCenter": {
+    "Title": "Coupon Center",
+    "Claim": "Claim Now",
+    "Claimed": "Claimed",
+    "Remaining": "{{count}}% Remaining"
+  },
+
+  "PersonalCenter": {
+    "Title": "Personal Center",
+    "HelloUser": "Hello, User",
+    "MemberLevel": "Gold Member",
+    "Points": "Points: 1,200",
+    "MyOrders": "My Orders",
+    "MyAddresses": "Address Management",
+    "MyCoupons": "Coupons / Red Packets",
+    "CustomerService": "Customer Service",
+    "Settings": "Settings",
+    "Logout": "Log Out"
+  }
+}

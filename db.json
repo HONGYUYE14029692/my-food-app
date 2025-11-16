@@ -1,0 +1,121 @@
+{
+  "addresses": [
+    {
+      "id": 1,
+      "tag": "家",
+      "name": "张三",
+      "phone": "13800138000",
+      "region": "北京市/北京市/海淀区",
+      "detail": "中关村大街1号",
+      "room": "A座 101",
+      "isDefault": true
+    },
+    {
+      "id": 2,
+      "tag": "公司",
+      "name": "李四",
+      "phone": "13900139000",
+      "region": "上海市/上海市/浦东新区",
+      "detail": "世纪大道88号",
+      "room": "10楼",
+      "isDefault": false
+    }
+  ],
+  "coupons": [
+    {
+      "id": "c1",
+      "amount": 5,
+      "conditionKey": "DemoCoupon1_Condition",
+      "scopeKey": "DemoCoupon1_Scope",
+      "expiryKey": "DemoCoupon1_Expiry",
+      "type": "unused"
+    },
+    {
+      "id": "c2",
+      "amount": 10,
+      "conditionKey": "DemoCoupon2_Condition",
+      "scopeKey": "DemoCoupon2_Scope",
+      "expiryKey": "DemoCoupon2_Expiry",
+      "type": "used"
+    },
+    {
+      "id": "c3",
+      "amount": 20,
+      "conditionKey": "DemoCoupon3_Condition",
+      "scopeKey": "DemoCoupon3_Scope",
+      "expiryKey": "DemoCoupon3_Expiry",
+      "type": "expired"
+    }
+  ],
+  "red-packet": {
+    "balance": 12.50,
+    "currency": "HKD"
+  },
+  "available-coupons": [
+    {
+      "id": "c4",
+      "amount": 8,
+      "conditionKey": "DemoCoupon4_Condition",
+      "scopeKey": "DemoCoupon4_Scope",
+      "expiryKey": "DemoCoupon4_Expiry",
+      "remaining": 50,
+      "type": "available"
+    },
+    {
+      "id": "c5",
+      "amount": 15,
+      "conditionKey": "DemoCoupon5_Condition",
+      "scopeKey": "DemoCoupon5_Scope",
+      "expiryKey": "DemoCoupon5_Expiry",
+      "remaining": 100,
+      "type": "available"
+    }
+  ],
+  "ranking": [
+    { "id": "r1", "rank": 1, "name": "骑手A", "avatar": "https://via.assets.so/50", "value": 58, "type": "orders", "period": "today" },
+    { "id": "r2", "rank": 2, "name": "骑手B", "avatar": "https://via.assets.so/50", "value": 55, "type": "orders", "period": "today" },
+    { "id": "r3", "rank": 3, "name": "骑手C", "avatar": "https://via.assets.so/50", "value": 50, "type": "orders", "period": "today" },
+    { "id": "r18", "rank": 18, "name": "骑手张三", "avatar": "https://via.assets.so/50", "value": 23, "type": "orders", "period": "today", "isMe": true }
+  ],
+  "rider-tasks": [
+    {
+      "id": "t1",
+      "titleKey": "TaskTitle.Complete20Orders",
+      "descriptionKey": "TaskDesc.Complete20Orders",
+      "progressCurrent": 15,
+      "progressTarget": 20,
+      "reward": 30,
+      "status": "inprogress"
+    },
+    {
+      "id": "t2",
+      "titleKey": "TaskTitle.OnTimeRate95",
+      "descriptionKey": "TaskDesc.OnTimeRate95",
+      "progressCurrent": 98,
+      "progressTarget": 95,
+      "reward": 50,
+      "status": "claimable"
+    },
+    {
+      "id": "t3",
+      "titleKey": "TaskTitle.MorningPeak",
+      "descriptionKey": "TaskDesc.MorningPeak",
+      "progressCurrent": 5,
+      "progressTarget": 5,
+      "reward": 20,
+      "status": "completed"
+    }
+  ],
+
+  "dashboard-kpis": {
+    "totalGmv": 120500.75,
+    "totalOrders": 850,
+    "activeRiders": 120,
+    "completionRate": 97.5
+  },
+  
+  "dashboard-order-trend": {
+    "labels": ["11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15"],
+    "values": [650, 700, 720, 800, 780, 810, 850]
+  }
+}

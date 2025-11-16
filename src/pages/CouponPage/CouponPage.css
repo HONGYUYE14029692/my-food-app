@@ -1,0 +1,70 @@
+/* src/pages/CouponPage/CouponPage.css */
+
+.coupon-page {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  padding-bottom: 20px;
+}
+
+.red-packet-card {
+  background: linear-gradient(135deg, #ff4d4f, #fa541c);
+  color: white;
+  padding: 24px;
+  margin: 16px;
+  border-radius: 8px;
+}
+
+.red-packet-title {
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+.red-packet-balance {
+  font-size: 40px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.coupon-tabs {
+  display: flex;
+  justify-content: space-around;
+  background-color: #fff;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.tab {
+  flex: 1;
+  padding: 14px 0;
+  border: none;
+  background: none;
+  font-size: 16px;
+  color: #555;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+}
+
+.tab.active {
+  color: #fa541c;
+  border-bottom: 3px solid #fa541c;
+  font-weight: bold;
+}
+
+.coupon-list {
+  padding-bottom: 60px; /* 为底部的“领券中心”留出空间 */
+}
+
+.coupon-center-link {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 16px;
+  background-color: #fff;
+  border-top: 1px solid #f0f0f0;
+  text-align: center;
+  font-size: 16px;
+  color: #fa541c;
+  font-weight: bold;
+  cursor: pointer;
+  box-sizing: border-box;
+}

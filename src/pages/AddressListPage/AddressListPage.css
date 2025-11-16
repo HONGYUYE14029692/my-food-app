@@ -1,0 +1,43 @@
+/* 让页面填满屏幕 */
+.address-list-page {
+  display: flex;
+  flex-direction: column;
+  /* 使用 min-height: 100vh; 比 height: 100vh; 更安全 */
+  min-height: 100vh; 
+  box-sizing: border-box; 
+}
+/* 列表区域可滚动 */
+.list-container {
+  flex-grow: 1;
+  overflow-y: auto;
+}
+/* 底部新增按钮固定 */
+.add-button-container {
+  padding: 16px;
+  border-top: 1px solid #f0f0f0;
+  background-color: #fff;
+  /* 确保它在内容滚动到底部时才出现 */
+  flex-shrink: 0; 
+}
+.add-button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  background-color: #fa541c; /* 醒目的颜色 */
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+/* 添加这个新样式 (Add this new style) */
+.add-button-link {
+  display: block; /* 让链接充满容器 */
+  padding: 12px;
+  font-size: 16px;
+  background-color: #fa541c;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  text-decoration: none; /* 去掉链接下划线 */
+}

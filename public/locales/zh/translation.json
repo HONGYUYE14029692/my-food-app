@@ -1,0 +1,80 @@
+{
+  "HomePage": "首页",
+  "AddressList": "地址列表",
+  "AddNewAddress": "新增地址",
+  "Welcome": "欢迎来到首页",
+  "EditAddress": "编辑地址",
+  "Coupons": "优惠券",
+
+  "AddressCard": {
+    "Default": "默认",
+    "Edit": "编辑",
+    "Delete": "删除"
+  },
+  
+  "AddressForm": {
+    "AddTitle": "新增地址",
+    "EditTitle": "编辑地址",
+    "Recipient": "收货人",
+    "RecipientPlaceholder": "请填写收货人姓名",
+    "Phone": "手机号",
+    "PhonePlaceholder": "请填写收货人手机号",
+    "MapPicker": "地图选点 (请拖动地图)",
+    "DetailAddress": "详细地址",
+    "DetailAddressPlaceholder": "街道、楼牌号等",
+    "Room": "门牌号",
+    "RoomPlaceholder": "例如 A座 101",
+    "Tag": "地址标签",
+    "TagHome": "家",
+    "TagCompany": "公司",
+    "TagSchool": "学校",
+    "SetDefault": "设为默认地址",
+    "Save": "保存"
+  },
+  
+  "DeleteConfirm": "你确定要删除这个地址吗？",
+
+  "CouponPage": {
+    "RedPacketBalance": "红包余额 (HKD)",
+    "TabUnused": "未使用",
+    "TabUsed": "已使用",
+    "TabExpired": "已过期",
+    "GoToCenter": "去领券中心 >",
+    
+    "DemoCoupon1_Condition": "满 ¥30 可用",
+    "DemoCoupon1_Scope": "全平台通用",
+    "DemoCoupon1_Expiry": "有效期至 2025-12-31",
+    "DemoCoupon2_Condition": "满 ¥50 可用",
+    "DemoCoupon2_Scope": "指定商家可用",
+    "DemoCoupon2_Expiry": "已于 2025-11-10 使用",
+    "DemoCoupon3_Condition": "满 ¥100 可用",
+    "DemoCoupon3_Scope": "新人专享",
+    "DemoCoupon3_Expiry": "已于 2025-11-01 过期",
+    "DemoCoupon4_Condition": "满 ¥80 可用",
+    "DemoCoupon4_Scope": "运费专用",
+    "DemoCoupon4_Expiry": "领取后7天内有效",
+    "DemoCoupon5_Condition": "满 ¥100 可用",
+    "DemoCoupon5_Scope": "全平台通用",
+    "DemoCoupon5_Expiry": "领取后30天内有效"
+  },
+
+  "CouponCenter": {
+    "Title": "领券中心",
+    "Claim": "立即领取",
+    "Claimed": "已领取",
+    "Remaining": "剩余 {{count}}%"
+  },
+
+  "PersonalCenter": {
+    "Title": "个人中心",
+    "HelloUser": "你好, 用户",
+    "MemberLevel": "黄金会员",
+    "Points": "积分: 1,200",
+    "MyOrders": "我的订单",
+    "MyAddresses": "地址管理",
+    "MyCoupons": "优惠券/红包",
+    "CustomerService": "联系客服",
+    "Settings": "设置",
+    "Logout": "退出登录"
+  }
+}

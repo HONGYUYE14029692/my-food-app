@@ -1,0 +1,103 @@
+/* src/pages/CouponCenterPage/CouponCenterPage.css */
+
+.coupon-center-page {
+  padding: 16px;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+.center-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.available-coupon-card {
+  display: flex;
+  margin-bottom: 16px;
+  height: 100px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.ac-left {
+  background-color: #fa541c;
+  color: white;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.ac-amount-currency {
+  font-size: 20px;
+}
+
+.ac-amount-value {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.ac-middle {
+  flex-grow: 1;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+.ac-condition {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.ac-scope {
+  font-size: 14px;
+  color: #555;
+  margin: 4px 0;
+}
+
+.ac-expiry {
+  font-size: 12px;
+  color: #999;
+}
+
+.ac-right {
+  width: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  border-left: 1px solid #f0f0f0;
+}
+
+.claim-button {
+  background-color: #fa541c;
+  color: white;
+  border: none;
+  border-radius: 16px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.claim-button.claimed,
+.claim-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.ac-remaining {
+  font-size: 12px;
+  color: #999;
+  margin-top: 8px;
+}

@@ -1,0 +1,20 @@
+# Dockerfile.backend (for json-server API)
+
+# 使用一个 Node.js 18 的轻量级镜像
+FROM node:18-alpine
+
+# 在镜像中创建一个工作目录
+WORKDIR /app
+
+# 1. 在容器内部全局安装 json-server
+RUN npm install -g json-server
+
+# 2. (关键) 只复制我们的数据库文件
+COPY db.json .
+
+# 3. 暴露我们一直在使用的 3004 端口
+EXPOSE 3004
+
+# 4. 启动服务器
+# (我们使用 --host 0.0.0.0 来允许容器外部的访问)
+CMD ["json-server", "--watch", "db.json", "--host", "0.0.0.0", "--port", "3004", "--cors"]
